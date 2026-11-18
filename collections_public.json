@@ -1,7 +1,66 @@
 {
-  "parsed_at": "2026-11-07T01:44:31.766517+00:00",
-  "total": 226,
+  "parsed_at": "2026-11-18T03:31:39.652885+00:00",
+  "total": 227,
   "collections": [
+    {
+      "reference": "7598281e-f1bb-4223-a2ac-42913795858c",
+      "title": "Іде Ісус по Раю, бачить — два сади горять",
+      "content_type": "character",
+      "visibility": "public",
+      "spoiler": true,
+      "nsfw": false,
+      "tags": [],
+      "labels_order": [
+        "Чоловіки",
+        "Жінки",
+        "Потребують уточнення"
+      ],
+      "entries": 27,
+      "vote_score": 7,
+      "comments_count": 2,
+      "created": 1794923347,
+      "updated": 1794926420,
+      "author": {
+        "reference": "48224f0b-d9c5-47ce-a24f-9c19e3aad121",
+        "username": "Snigh",
+        "avatar": "https://cdn.hikka.io/uploads/Shign/avatar/3d6e593d-3834-4f5e-898b-86eee08ec1da.jpg"
+      },
+      "collection": [
+        {
+          "content_type": "character",
+          "order": 1,
+          "label": "Чоловіки",
+          "comment": null,
+          "content": {
+            "name": "Котоміне Кірей",
+            "image": "https://cdn.hikka.io/content/characters/kirei-kotomine-2168fd/sXvRtIjz_YKpdzKSq5R_2A.jpg",
+            "slug": "kirei-kotomine-2168fd"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 2,
+          "label": "Чоловіки",
+          "comment": null,
+          "content": {
+            "name": "Енріко Пуччі",
+            "image": "https://cdn.hikka.io/content/characters/enrico-pucci-c5bc46/hkHYtJBsz1ZEk7FGQ4FZag.jpg",
+            "slug": "enrico-pucci-c5bc46"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 3,
+          "label": "Чоловіки",
+          "comment": null,
+          "content": {
+            "name": "Ніколас Д. Вульфвуд",
+            "image": "https://cdn.hikka.io/content/characters/nicholas-d-wolfwood-d9eb2c/gHioIlG5PAFv37cdjnT8sg.jpg",
+            "slug": "nicholas-d-wolfwood-d9eb2c"
+          }
+        }
+      ]
+    },
     {
       "reference": "63482c4d-4402-412b-ad9d-dcde580a2620",
       "title": "Манґа, яку рекомендує Хідео Коджіма",
