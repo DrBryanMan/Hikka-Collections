@@ -1,7 +1,71 @@
 {
-  "parsed_at": "2026-11-18T03:31:39.652885+00:00",
-  "total": 227,
+  "parsed_at": "2026-11-19T03:03:33.185314+00:00",
+  "total": 228,
   "collections": [
+    {
+      "reference": "4c188673-89a8-4de2-b34d-2573de983975",
+      "title": "MP3 player",
+      "content_type": "character",
+      "visibility": "public",
+      "spoiler": false,
+      "nsfw": false,
+      "tags": [
+        "музика",
+        "аніме",
+        "player"
+      ],
+      "labels_order": [
+        "В аніме/манзі",
+        "На офіційних артах",
+        "Потрібно перевірити",
+        "Винятки"
+      ],
+      "entries": 61,
+      "vote_score": 5,
+      "comments_count": 3,
+      "created": 1795019595,
+      "updated": 1795023481,
+      "author": {
+        "reference": "61cfb7db-e2e7-46c0-a88c-6b221b62112f",
+        "username": "Mizuno21",
+        "avatar": "https://cdn.hikka.io/uploads/Mizuno21/avatar/79870988-7bce-470b-9856-44463f02f180.jpg"
+      },
+      "collection": [
+        {
+          "content_type": "character",
+          "order": 1,
+          "label": "В аніме/манзі",
+          "comment": "Ілюстрація в оригінальній манзі",
+          "content": {
+            "name": "Онда Ака",
+            "image": "https://cdn.hikka.io/content/characters/aka-onda-4f874d/Hz91JoMLFt9SKG37zriIKQ.jpg",
+            "slug": "aka-onda-4f874d"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 2,
+          "label": "В аніме/манзі",
+          "comment": "Microsoft Zune",
+          "content": {
+            "name": "Сенджьоґахара Хітаґі",
+            "image": "https://cdn.hikka.io/content/characters/hitagi-senjougahara-4b41c0/ERyMLE8MnJzAshWpX_AQ0w.jpg",
+            "slug": "hitagi-senjougahara-4b41c0"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 3,
+          "label": "В аніме/манзі",
+          "comment": "Так само, якщо вірити реддіту",
+          "content": {
+            "name": "Арараґі Койомі",
+            "image": "https://cdn.hikka.io/content/characters/koyomi-araragi-1c374c/v2B4hlbsrXSn_j9oPHfiqg.jpg",
+            "slug": "koyomi-araragi-1c374c"
+          }
+        }
+      ]
+    },
     {
       "reference": "7598281e-f1bb-4223-a2ac-42913795858c",
       "title": "Іде Ісус по Раю, бачить — два сади горять",
