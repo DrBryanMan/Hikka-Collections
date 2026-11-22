@@ -1,7 +1,67 @@
 {
-  "parsed_at": "2026-11-19T03:03:33.185314+00:00",
-  "total": 228,
+  "parsed_at": "2026-11-22T02:00:09.326527+00:00",
+  "total": 229,
   "collections": [
+    {
+      "reference": "d61a3471-7b78-4321-bda7-13ebbd40634a",
+      "title": "Вигнані з мети — та все ж найсильніші",
+      "content_type": "character",
+      "visibility": "public",
+      "spoiler": false,
+      "nsfw": false,
+      "tags": [
+        "здібності"
+      ],
+      "labels_order": [
+        "Перелік",
+        "Потребують уточнення"
+      ],
+      "entries": 11,
+      "vote_score": 4,
+      "comments_count": 0,
+      "created": 1795161407,
+      "updated": 1795163692,
+      "author": {
+        "reference": "48224f0b-d9c5-47ce-a24f-9c19e3aad121",
+        "username": "Snigh",
+        "avatar": "https://cdn.hikka.io/uploads/Shign/avatar/3d6e593d-3834-4f5e-898b-86eee08ec1da.jpg"
+      },
+      "collection": [
+        {
+          "content_type": "character",
+          "order": 1,
+          "label": "Перелік",
+          "comment": "-Народжений у клані магів\n-Від народження позбавлений магічної енергії\n-Обдарований фізичною могутністю",
+          "content": {
+            "name": "Фушіґуро Тоджі",
+            "image": "https://cdn.hikka.io/content/characters/touji-fushiguro-e44fbe/TCbfY8QB7wKc3mUgzQdxug.jpg",
+            "slug": "touji-fushiguro-e44fbe"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 2,
+          "label": "Перелік",
+          "comment": "-На відміну від більшості нінджя, не здатний до нінджюцу та ґенджюцу\n-Досягає неабиякої майстерності в тайджюцю - техніках бойових мистецтв",
+          "content": {
+            "name": "Рок Лі",
+            "image": "https://cdn.hikka.io/content/characters/rock-lee-779975/ULVaIJci-RBRadUh-iG_Zg.jpg",
+            "slug": "rock-lee-779975"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 3,
+          "label": "Перелік",
+          "comment": "-Позбавлений магічної сили в світі магії\n-Компенсує це тренуваннями, фізичною силою та антимагією",
+          "content": {
+            "name": "Аста",
+            "image": "https://cdn.hikka.io/content/characters/asta-e285f5/V49nJmkJQ6mLGwQUT8w-eQ.jpg",
+            "slug": "asta-e285f5"
+          }
+        }
+      ]
+    },
     {
       "reference": "4c188673-89a8-4de2-b34d-2573de983975",
       "title": "MP3 player",
