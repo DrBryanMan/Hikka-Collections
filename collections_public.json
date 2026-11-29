@@ -1,7 +1,66 @@
 {
-  "parsed_at": "2026-11-27T04:00:53.971991+00:00",
-  "total": 230,
+  "parsed_at": "2026-11-29T02:55:07.221530+00:00",
+  "total": 231,
   "collections": [
+    {
+      "reference": "18a37970-bb73-4ad9-adf3-961f3bce7635",
+      "title": "Наш спів врятує світ!",
+      "content_type": "anime",
+      "visibility": "public",
+      "spoiler": false,
+      "nsfw": false,
+      "tags": [
+        "айдоли",
+        "пісні",
+        "музика"
+      ],
+      "labels_order": [],
+      "entries": 15,
+      "vote_score": 5,
+      "comments_count": 2,
+      "created": 1795887587,
+      "updated": 1795887587,
+      "author": {
+        "reference": "82e5b241-f602-41be-9754-3d8cc0488a3a",
+        "username": "Voytsik",
+        "avatar": "https://cdn.hikka.io/uploads/Voytsik/avatar/0ebc4ff0-e630-4d25-a352-e5be9ef76159.jpg"
+      },
+      "collection": [
+        {
+          "content_type": "anime",
+          "order": 1,
+          "label": null,
+          "comment": "Прибульці",
+          "content": {
+            "title": "Зомбіленд Саґа Фільм",
+            "image": "https://cdn.hikka.io/content/anime/zombieland-saga-movie-072b1b/JVnSLQWTPVTfTaWTMoIScw.jpg",
+            "slug": "zombieland-saga-movie-072b1b"
+          }
+        },
+        {
+          "content_type": "anime",
+          "order": 2,
+          "label": null,
+          "comment": "Прибульці",
+          "content": {
+            "title": "Спів войовничих принцес: Мехасимфонія",
+            "image": "https://cdn.hikka.io/content/anime/senki-zesshou-symphogear-dd6bc1/IZ_7aeR-hiUCcdIk_mwAIQ.jpg",
+            "slug": "senki-zesshou-symphogear-dd6bc1"
+          }
+        },
+        {
+          "content_type": "anime",
+          "order": 3,
+          "label": null,
+          "comment": "Прибульці",
+          "content": {
+            "title": "Wonder Momo",
+            "image": "https://cdn.hikka.io/content/anime/wonder-momo-4c4c34/LBsFZ94_1SiVcP1Z2Nkvzw.jpg",
+            "slug": "wonder-momo-4c4c34"
+          }
+        }
+      ]
+    },
     {
       "reference": "741ca9ac-7539-4a01-b697-3ead81514089",
       "title": "Архетип «Катастрофа»",
