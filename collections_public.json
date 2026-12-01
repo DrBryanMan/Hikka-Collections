@@ -1,7 +1,68 @@
 {
-  "parsed_at": "2026-11-29T02:55:07.221530+00:00",
-  "total": 231,
+  "parsed_at": "2026-12-01T10:33:08.167933+00:00",
+  "total": 232,
   "collections": [
+    {
+      "reference": "1e288bc9-f931-4a25-8a74-8e3bfa255406",
+      "title": "Творці зброї",
+      "content_type": "character",
+      "visibility": "public",
+      "spoiler": false,
+      "nsfw": false,
+      "tags": [],
+      "labels_order": [
+        "Істинне творення",
+        "Перетворення",
+        "Перетворення на основі рідин",
+        "Потребують уточнення",
+        "Творці однієї зброї"
+      ],
+      "entries": 32,
+      "vote_score": 3,
+      "comments_count": 3,
+      "created": 1795989470,
+      "updated": 1796120976,
+      "author": {
+        "reference": "48224f0b-d9c5-47ce-a24f-9c19e3aad121",
+        "username": "Snigh",
+        "avatar": "https://cdn.hikka.io/uploads/Shign/avatar/3d6e593d-3834-4f5e-898b-86eee08ec1da.jpg"
+      },
+      "collection": [
+        {
+          "content_type": "character",
+          "order": 1,
+          "label": "Істинне творення",
+          "comment": null,
+          "content": {
+            "name": "Емія Шіро",
+            "image": "https://cdn.hikka.io/content/characters/shirou-emiya-2a59b5/Ln1Sx2k6yp7mzVj_e4KZ4w.jpg",
+            "slug": "shirou-emiya-2a59b5"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 2,
+          "label": "Істинне творення",
+          "comment": null,
+          "content": {
+            "name": "Арчер",
+            "image": "https://cdn.hikka.io/content/characters/archer-d04b63/L3_H4WYxedQ8U_fyoin0yQ.jpg",
+            "slug": "archer-d04b63"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 3,
+          "label": "Істинне творення",
+          "comment": null,
+          "content": {
+            "name": "Emiya (Alter)",
+            "image": "https://cdn.hikka.io/content/characters/emiya-alter-90a1c0/DjWxX818BvrkW6QMofnnlA.jpg",
+            "slug": "emiya-alter-90a1c0"
+          }
+        }
+      ]
+    },
     {
       "reference": "18a37970-bb73-4ad9-adf3-961f3bce7635",
       "title": "Наш спів врятує світ!",
