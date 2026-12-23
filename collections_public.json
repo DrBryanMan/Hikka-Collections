@@ -1,7 +1,62 @@
 {
-  "parsed_at": "2026-12-01T10:33:08.167933+00:00",
-  "total": 232,
+  "parsed_at": "2026-12-23T02:03:03.276680+00:00",
+  "total": 233,
   "collections": [
+    {
+      "reference": "23b9dcf7-d2bd-4d03-b9b0-c5c0e559905f",
+      "title": "Реїнкарнатори/потраплянці без чітерних здібностей",
+      "content_type": "character",
+      "visibility": "public",
+      "spoiler": false,
+      "nsfw": false,
+      "tags": [],
+      "labels_order": [],
+      "entries": 23,
+      "vote_score": 6,
+      "comments_count": 5,
+      "created": 1797938766,
+      "updated": 1797981258,
+      "author": {
+        "reference": "2083e580-5265-491e-aeb3-aecd6ab3a33c",
+        "username": "Nagicchi",
+        "avatar": "https://cdn.hikka.io/uploads/Nagicchi/avatar/560ab7ec-9198-48ec-8d63-f5976cdc1c6e.jpg"
+      },
+      "collection": [
+        {
+          "content_type": "character",
+          "order": 1,
+          "label": null,
+          "comment": "До перемоги над Зеро",
+          "content": {
+            "name": "Роланд Вімблдон",
+            "image": "https://cdn.hikka.io/content/characters/roland-wimbledon-4cd781/1ALI4_4qu-C_aOfceGWfyA.jpg",
+            "slug": "roland-wimbledon-4cd781"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 2,
+          "label": null,
+          "comment": null,
+          "content": {
+            "name": "Амамі Юйто",
+            "image": "https://cdn.hikka.io/content/characters/amami-yuito-a48c06/mwp4qKGs9vPHe9CHjsZOHQ.jpg",
+            "slug": "amami-yuito-a48c06"
+          }
+        },
+        {
+          "content_type": "character",
+          "order": 3,
+          "label": null,
+          "comment": null,
+          "content": {
+            "name": "Нанахоші Шідзука",
+            "image": "https://cdn.hikka.io/content/characters/shizuka-nanahoshi-65a919/i8Z5f0cDgD-nNjK7df-PLA.jpg",
+            "slug": "shizuka-nanahoshi-65a919"
+          }
+        }
+      ]
+    },
     {
       "reference": "1e288bc9-f931-4a25-8a74-8e3bfa255406",
       "title": "Творці зброї",
